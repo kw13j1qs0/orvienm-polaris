@@ -1,0 +1,20 @@
+# A specification that declares a policy rule.
+#
+# `policy.forbid` lists directory names that must not appear anywhere inside
+# the declared structure. `orvienm policy` reports what it finds and exits 0;
+# `orvienm policy --strict` exits 2 when a violation is present, which is the
+# form to gate automation on.
+version: 1
+style: enterprise
+
+structure:
+  name: fintech-platform
+  directories:
+    - core
+    - governance
+    - products
+
+policy:
+  forbid:
+    - tmp
+    - backup

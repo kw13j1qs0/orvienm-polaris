@@ -1,0 +1,9 @@
+version: 1
+style: enterprise
+
+structure:
+  name: Empresa X
+  directories:
+    - Financeiro/Contas a Pagar
+    - Financeiro/Contas a Receber
+    - Marketing/Planejamento/2026

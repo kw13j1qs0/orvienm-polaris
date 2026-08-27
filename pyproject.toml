@@ -1,0 +1,40 @@
+[project]
+name = "orvienm"
+version = "0.3.0"
+description = "Deterministic structure-as-code CLI"
+authors = [
+    { name = "Daniel Sanches" }
+]
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Build Tools",
+]
+dependencies = [
+    "pyyaml>=6.0",
+    "colorama>=0.4"
+]
+
+[project.scripts]
+orvienm = "orvienm.cli:main"
+
+[tool.setuptools]
+packages = ["orvienm"]
+
+[tool.pytest.ini_options]
+# The Engine suite is tests/. Scoping collection here keeps a bare `pytest`
+# pointed at it rather than walking the repository root.
+testpaths = ["tests"]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
